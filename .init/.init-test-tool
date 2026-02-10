@@ -1,0 +1,4 @@
+{
+    "command": "npm run test",
+    "working_directory": "/tmp/kavia/workspace/code-generation/hello-world-application-10193-10088/hello_world_frontend"
+}
